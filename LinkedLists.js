@@ -1,4 +1,4 @@
-class Node{
+export class Node{
     constructor(value){
         this.value = value
         this.next = null
@@ -6,7 +6,7 @@ class Node{
 
     
 }
-class LinkedList{
+export class LinkedList{
     constructor(value){
         const newNode = new Node(value)
         this.head = newNode
@@ -139,6 +139,4 @@ class LinkedList{
     }
 
 }
-
-let myLinkedList = new LinkedList(4)
 
