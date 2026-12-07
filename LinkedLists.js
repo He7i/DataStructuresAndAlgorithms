@@ -138,5 +138,49 @@ export class LinkedList{
         return this
     }
 
+    findMiddleNode(){
+       let slow = this.head
+       let fast = this.head
+       
+       if(slow === null) return null
+
+       while(fast !== null && fast.next !== null){
+          fast = fast.next.next
+          slow = slow.next
+       }
+       return slow
+
+     }
+
+      hasLoop(){
+        
+        let slow = this.head
+        let fast = this.head
+        
+        while(fast !== null && fast.next != null){
+            fast = fast.next.next
+            slow = slow.next
+            if(fast === slow){
+                return true
+            }
+        }
+        return false
+    }
+
+    binaryToDecimal(){
+	   
+	    if(this.head === null) return 0
+	    let iterator = this.head
+	    let num = iterator.value;
+	    iterator = iterator.next
+	    while(iterator !== null){
+	        num = num *2
+	        num = num + iterator.value
+	        iterator = iterator.next
+	    }
+	    
+	    return num
+	}
+
 }
 
